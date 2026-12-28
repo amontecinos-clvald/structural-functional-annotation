@@ -1,0 +1,6 @@
+dataset	url	bytes	sha256
+NCBI_yeast_genome	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_genomic.fna.gz	3843460	1ec41f951b35f2752d5065edeafe6972455609d4383fb36dae12519a60b27a73
+NCBI_yeast_proteins	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_protein.faa.gz	1848181	43b97707ae1a08a4b30c200aba6e5c39be47c674321b096478065a2400b1494e
+BRAKER_genome.fa	https://raw.githubusercontent.com/Gaius-Augustus/BRAKER/v3.0.8/example/genome.fa	1016700	7ed1c78fc2bcbbc5424ea3b42f89e9454b7a70559805e9fbf2856b9b10f8007e
+BRAKER_proteins.fa	https://raw.githubusercontent.com/Gaius-Augustus/BRAKER/v3.0.8/example/proteins.fa	2695038	52c0e7dc95ae0edb3effa2da482a2e5311d1c10ed3f71504d318a5aa33c662da
+BRAKER_RNAseq	https://bioinf.uni-greifswald.de/augustus/datasets/RNAseq.bam	171459517	2e4c036910c7c91f2a2948417575395b129ece760a072c2fad397347c5ecd437

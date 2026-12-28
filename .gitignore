@@ -1,0 +1,8 @@
+__pycache__/
+*.log
+results/
+work/
+*.fastq*
+*.fasta
+*.faa
+*.bam

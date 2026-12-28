@@ -1,0 +1,5 @@
+query	expected_subject	length_aa	exact_match
+GENE_00001.t1	REF_00001	150	True
+GENE_00002.t1	REF_00002	150	True
+GENE_00003.t1	REF_00003	150	True
+GENE_00004.t1	REF_00004	150	True

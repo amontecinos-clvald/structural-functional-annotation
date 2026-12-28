@@ -1,0 +1,1 @@
+Observed tables were copied from checksum-verified execution archives. Logs, original research inputs, local server paths, and biological sequences are excluded. Synthetic data are generated independently; public controls are cited explicitly. The packaged driver is a consolidation, not a new end-to-end external run. No license has been assigned.

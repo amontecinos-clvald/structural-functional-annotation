@@ -1,0 +1,2 @@
+truth_bp	masked_bp	TP	FP	FN	recall	precision
+18000	17998	17998	0	2	0.9998888888888889	1.0

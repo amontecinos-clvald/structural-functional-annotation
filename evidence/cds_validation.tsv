@@ -1,0 +1,5 @@
+transcript	expected_aa	observed_aa	exact_match
+GENE_00001.t1	150	150	True
+GENE_00002.t1	150	150	True
+GENE_00003.t1	150	150	True
+GENE_00004.t1	150	150	True
